@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zeenat Shahzad | AI Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f8fc;
+      color: #20213a;
+      line-height: 1.7;
+    }
+    header {
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      border-bottom: 1px solid #e5e7ef;
+      position: sticky;
+      top: 0;
+    }
+    header strong { font-size: 22px; color: #6157e8; }
+    nav a {
+      margin-left: 18px;
+      text-decoration: none;
+      color: #34364c;
+    }
+    main { max-width: 1000px; margin: auto; padding: 45px 22px; }
+    .hero {
+      padding: 65px 0;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+    .tag { color: #6157e8; font-weight: bold; }
+    h1 { font-size: clamp(38px, 6vw, 62px); line-height: 1.1; }
+    h2 { color: #6157e8; }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      border: 1px solid #e4e5f0;
+      margin: 18px 0;
+      box-shadow: 0 8px 25px #20213a0a;
+    }
+    .avatar {
+      background: #e9e7ff;
+      color: #6157e8;
+      width: 100px;
+      height: 100px;
+      border-radius: 25px;
+      display: grid;
+      place-items: center;
+      font-size: 36px;
+      font-weight: bold;
+    }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skills span {
+      background: #e9e7ff;
+      color: #4940b6;
+      padding: 8px 14px;
+      border-radius: 20px;
+    }
+    .button {
+      display: inline-block;
+      background: #6157e8;
+      color: white;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      margin: 5px 8px 5px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: white;
+      color: #626b80;
+    }
+    @media (max-width: 650px) {
+      header { padding: 16px; flex-wrap: wrap; gap: 12px; }
+      nav a { margin-left: 8px; font-size: 14px; }
+      .hero { grid-template-columns: 1fr; padding: 35px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Zeenat.</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="tag">BS ARTIFICIAL INTELLIGENCE STUDENT</p>
+        <h1>Hi, I'm Zeenat Shahzad.</h1>
+        <h2>Curious by nature. Building for tomorrow.</h2>
+        <p>
+          I'm an AI student learning programming and exploring
+          how intelligent technology can solve real-world problems.
+          I believe in learning by doing and improving every day.
+        </p>
+        <a class="button" href="#projects">Explore My Projects</a>
+        <a class="button" href="#contact">Let's Connect</a>
+      </div>
+      <div class="card">
+        <div class="avatar">ZS</div>
+        <h2>Zeenat Shahzad</h2>
+        <p>BS Artificial Intelligence</p>
+        <p>Interested in programming, AI, and technology.</p>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>
+        I am developing my foundation in computer programming
+        and artificial intelligence. My goal is to keep learning,
+        build useful projects, and grow as a future AI professional.
+      </p>
+      <p><strong>Program:</strong> BS Artificial Intelligence</p>
+      <p><strong>Focus:</strong> Programming and AI</p>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills & Interests</h2>
+      <div class="skills">
+        <span>C++ Basics</span>
+        <span>Python — Beginner</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Artificial Intelligence</span>
+        <span>Problem Solving</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="card">
+        <h3>Problem-Solving Chatbot</h3>
+        <p>
+          A student project in progress, designed to understand
+          questions, clarify user needs, and explain solutions step by step.
+        </p>
+        <p class="tag">AI Concepts · In Progress</p>
+      </div>
+      <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          A responsive website introducing my background,
+          skills, projects, and learning journey.
+        </p>
+        <p class="tag">HTML · CSS · GitHub Pages</p>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Let's Connect</h2>
+      <p>
+        I'm happy to connect with fellow students, learn from others,
+        and explore opportunities in AI and technology.
+      </p>
+      <a class="button"
+         href="https://www.linkedin.com/"
+         target="_blank">Visit LinkedIn</a>
+      <a class="button"
+         href="https://github.com/"
+         target="_blank">Visit GitHub</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Zeenat Shahzad · Learning, Building, Improving
+  </footer>
+</body>
+</html>
